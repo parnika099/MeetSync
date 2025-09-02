@@ -1,0 +1,31 @@
+{
+  "name": "meeting-minutes-app",
+  "version": "1.0.0",
+  "description": "Intelligent meeting notes application with real-time transcription and analysis",
+  "main": "index.js",
+  "scripts": {
+    "dev": "concurrently \"npm run dev:backend\" \"npm run dev:frontend\"",
+    "dev:backend": "cd backend && uv run python main.py",
+    "dev:frontend": "cd frontend && npm run dev",
+    "build:frontend": "cd frontend && npm run build",
+    "setup": "cd backend && uv sync && cd ../frontend && npm install",
+    "setup:backend": "cd backend && uv sync",
+    "start": "npm run dev"
+  },
+  "keywords": [
+    "meetings",
+    "transcription",
+    "notes",
+    "analysis",
+    "collaboration"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.2",
+    "eslint": "^8.57.0",
+    "@typescript-eslint/eslint-plugin": "^6.21.0",
+    "@typescript-eslint/parser": "^6.21.0",
+    "jest": "^29.7.0"
+  }
+}
